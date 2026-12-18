@@ -765,6 +765,10 @@
     "kdk_25a5279m"
    ],
    "reason": "Apple's AppleHDA.kext 600.2 (with its IOHDAFamily, AppleHDAController, DspFuncLib, AppleHDAHardwareConfigDriver, AppleMikeyDriver plug-ins and HAL plug-in), Apple-signed and untouched, from KDK 25A5279m (patches/golden-gate-applehda/make); Apple binaries: kept in the store, never published"
+  },
+  "mbp162_efi": {
+   "class": "harvested",
+   "reason": "the laptop's OpenCore EFI built by OpCore-Simplify (MacBookPro16,2, i7-13620H); not shipped in a release"
   }
  }
 }

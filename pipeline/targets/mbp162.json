@@ -1,0 +1,395 @@
+{
+ "model": "MacBookPro16,2",
+ "board_id": "Mac-5F9802EFE386AA28",
+ "gpu": "Intel UHD Graphics (13th Gen Intel Core i7-13620H, WhateverXe)",
+ "comment": "mbp162: a MacBookPro16,2 laptop build (13th Gen Intel Core i7-13620H, 6P+4E, Intel UHD Graphics, VoodooI2C/VoodooPS2, battery, BrightnessKeys, Intel Wi-Fi/Bluetooth). It carries the OpenCore EFI the owner built with OpCore-Simplify (config, kexts, ACPI, resources) as the model pack opencore-mbp162; the OpenCore binaries stay the pinned release. Not for Mac hardware.",
+ "generic": true,
+ "efi_build": {
+  "base": "qemu_reference",
+  "extra_drivers": [
+   "ResetNvramEntry.efi"
+  ],
+  "comment": "The pipeline base ESP (OpenCore on OVMF with the pinned release binaries); opencore-mbp162 then replaces its config.plist, ACPI, Kexts and Resources with the laptop EFI from row mbp162_efi."
+ },
+ "facts": {
+  "gpu": [],
+  "firmware": "none",
+  "cpu": {
+   "class": "Raptor Lake",
+   "why": "The laptop CPU: Intel Core i7-13620H (Raptor Lake-P, 6 performance + 4 efficiency cores). It has AVX2, FMA, BMI1/2, MOVBE and the other Haswell-and-newer instructions; -crypt_force_avx applies.",
+   "flags": [
+    "FPU",
+    "VME",
+    "DE",
+    "PSE",
+    "TSC",
+    "MSR",
+    "PAE",
+    "MCE",
+    "CX8",
+    "APIC",
+    "SEP",
+    "MTRR",
+    "PGE",
+    "MCA",
+    "CMOV",
+    "PAT",
+    "PSE36",
+    "CLFSH",
+    "MMX",
+    "FXSR",
+    "SSE",
+    "SSE2",
+    "SSE3",
+    "PCLMULQDQ",
+    "DTES64",
+    "MON",
+    "DS-CPL",
+    "VMX",
+    "SMX",
+    "EST",
+    "TM2",
+    "SSSE3",
+    "CX16",
+    "SDBG",
+    "FMA",
+    "CMPXCHG16B",
+    "xTPR",
+    "PDCM",
+    "PCID",
+    "DCA",
+    "SSE4.1",
+    "SSE4.2",
+    "x2APIC",
+    "MOVBE",
+    "POPCNT",
+    "TSC-deadline",
+    "AES",
+    "XSAVE",
+    "OSXSAVE",
+    "RDRAND",
+    "F16C",
+    "RDWRFSGS",
+    "FSGSBASE",
+    "SMEP",
+    "BMI1",
+    "AVX2",
+    "SMAP",
+    "BMI2",
+    "ERMS",
+    "INVPCID",
+    "RTM",
+    "RDT-M",
+    "ADX",
+    "CLFLUSHOPT",
+    "CLWB",
+    "RDSEED"
+   ]
+  }
+ },
+ "platform_data": {
+  "opencore_mbp162": true,
+  "opencore_reasons": {
+   "acpi:SSDT-ALS0.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-ALS0.aml",
+   "acpi:SSDT-Disable_NVMe_PEG2.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-Disable_NVMe_PEG2.aml",
+   "acpi:SSDT-EC.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-EC.aml",
+   "acpi:SSDT-GPI0.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-GPI0.aml",
+   "acpi:SSDT-MCHC.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-MCHC.aml",
+   "acpi:SSDT-PLUG-ALT.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-PLUG-ALT.aml",
+   "acpi:SSDT-PNLF.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-PNLF.aml",
+   "acpi:SSDT-RTCAWAC.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-RTCAWAC.aml",
+   "acpi:SSDT-SBUS.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-SBUS.aml",
+   "acpi:SSDT-USB-Reset.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-USB-Reset.aml",
+   "acpi:SSDT-USBX.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-USBX.aml",
+   "acpi:SSDT-XOSI.aml": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: SSDT-XOSI.aml",
+   "booter-quirk:DevirtualiseMmio": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): this laptop UEFI needs booter-quirk DevirtualiseMmio",
+   "booter-quirk:ProtectUefiServices": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): this laptop UEFI needs booter-quirk ProtectUefiServices",
+   "booter-quirk:RebuildAppleMemoryMap": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): this laptop UEFI needs booter-quirk RebuildAppleMemoryMap",
+   "booter-quirk:SyncRuntimePermissions": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): this laptop UEFI needs booter-quirk SyncRuntimePermissions",
+   "device:PciRoot(0x0)/Pci(0x1f,0x3)": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: PciRoot(0x0)/Pci(0x1f,0x3)",
+   "device:PciRoot(0x0)/Pci(0x2,0x0)": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi) for this laptop: PciRoot(0x0)/Pci(0x2,0x0)",
+   "kernel-block:com.apple.iokit.IONDRVSupport": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): kernel-block:com.apple.iokit.IONDRVSupport",
+   "kernel-patch:force HT enabled for High Sierra or earlier (untested)": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): force HT enabled for High Sierra or earlier (untested)",
+   "kernel-patch:force HT enabled for Mojave to Sonoma": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): force HT enabled for Mojave to Sonoma",
+   "kernel-patch:force HT enabled for Sequoia or later": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): force HT enabled for Sequoia or later",
+   "kernel-quirk:CustomSMBIOSGuid": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): this laptop UEFI needs kernel-quirk CustomSMBIOSGuid",
+   "kext:AppleALC.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs AppleALC.kext for its hardware",
+   "kext:BTLEAdvFixup.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs BTLEAdvFixup.kext for its hardware",
+   "kext:BrightnessKeys.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs BrightnessKeys.kext for its hardware",
+   "kext:CpuTopologyRebuild.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs CpuTopologyRebuild.kext for its hardware",
+   "kext:ForbiddenItlwm.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs ForbiddenItlwm.kext for its hardware",
+   "kext:IntelBluetoothFirmware.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs IntelBluetoothFirmware.kext for its hardware",
+   "kext:NVMeFix.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs NVMeFix.kext for its hardware",
+   "kext:RealtekRTL8111.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs RealtekRTL8111.kext for its hardware",
+   "kext:SMCBatteryManager.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs SMCBatteryManager.kext for its hardware",
+   "kext:SMCLightSensor.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs SMCLightSensor.kext for its hardware",
+   "kext:SMCProcessor.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs SMCProcessor.kext for its hardware",
+   "kext:SMCSuperIO.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs SMCSuperIO.kext for its hardware",
+   "kext:SimpleHDA.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs SimpleHDA.kext for its hardware",
+   "kext:USBToolBox.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs USBToolBox.kext for its hardware",
+   "kext:UTBDefault.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs UTBDefault.kext for its hardware",
+   "kext:VoodooI2C.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs VoodooI2C.kext for its hardware",
+   "kext:VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext for its hardware",
+   "kext:VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext for its hardware",
+   "kext:VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext for its hardware",
+   "kext:VoodooI2CHID.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs VoodooI2CHID.kext for its hardware",
+   "kext:VoodooPS2Controller.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs VoodooPS2Controller.kext for its hardware",
+   "kext:VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext for its hardware",
+   "kext:VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext for its hardware",
+   "kext:VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext for its hardware",
+   "kext:WhateverXe.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs WhateverXe.kext for its hardware",
+   "kext:XHCI-unsupported.kext": "opencore-mbp162: carried from the laptop OpenCore EFI built by OpCore-Simplify (row mbp162_efi); this MacBookPro16,2 laptop needs XHCI-unsupported.kext for its hardware",
+   "nvram-add:4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:background-color": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:background-color",
+   "nvram-add:4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:revcpu": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:revcpu",
+   "nvram-add:4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:revcpuname": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:revcpuname",
+   "nvram-add:4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:revpatch=sbvmm,cpuname": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:revpatch=sbvmm,cpuname",
+   "nvram-add:4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:rtc-blacklist": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:rtc-blacklist",
+   "nvram-add:7C436110-AB2A-4BBB-A880-FE41995C9F82:ForceDisplayRotationInEFI": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 7C436110-AB2A-4BBB-A880-FE41995C9F82:ForceDisplayRotationInEFI",
+   "nvram-add:7C436110-AB2A-4BBB-A880-FE41995C9F82:SystemAudioVolume": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 7C436110-AB2A-4BBB-A880-FE41995C9F82:SystemAudioVolume",
+   "nvram-add:7C436110-AB2A-4BBB-A880-FE41995C9F82:bluetoothExternalDongleFailed": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 7C436110-AB2A-4BBB-A880-FE41995C9F82:bluetoothExternalDongleFailed",
+   "nvram-add:7C436110-AB2A-4BBB-A880-FE41995C9F82:bluetoothInternalControllerInfo": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 7C436110-AB2A-4BBB-A880-FE41995C9F82:bluetoothInternalControllerInfo",
+   "nvram-add:7C436110-AB2A-4BBB-A880-FE41995C9F82:csr-active-config=430a0000": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 7C436110-AB2A-4BBB-A880-FE41995C9F82:csr-active-config=430a0000",
+   "nvram-add:7C436110-AB2A-4BBB-A880-FE41995C9F82:prev-lang:kbd": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 7C436110-AB2A-4BBB-A880-FE41995C9F82:prev-lang:kbd",
+   "nvram-delete:4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:background-color": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:background-color",
+   "nvram-delete:4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:rtc-blacklist": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102:rtc-blacklist",
+   "nvram-delete:7C436110-AB2A-4BBB-A880-FE41995C9F82:ForceDisplayRotationInEFI": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 7C436110-AB2A-4BBB-A880-FE41995C9F82:ForceDisplayRotationInEFI",
+   "nvram-delete:7C436110-AB2A-4BBB-A880-FE41995C9F82:bluetoothExternalDongleFailed": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 7C436110-AB2A-4BBB-A880-FE41995C9F82:bluetoothExternalDongleFailed",
+   "nvram-delete:7C436110-AB2A-4BBB-A880-FE41995C9F82:bluetoothInternalControllerInfo": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): NVRAM setting 7C436110-AB2A-4BBB-A880-FE41995C9F82:bluetoothInternalControllerInfo",
+   "security:ExposeSensitiveData=6": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): picker/security setting ExposeSensitiveData=6",
+   "uefi-quirk:ReleaseUsbOwnership": "opencore-mbp162: carried from the laptop OpenCore EFI (row mbp162_efi): this laptop UEFI needs uefi-quirk ReleaseUsbOwnership",
+   "booter-quirk:AvoidRuntimeDefrag": "opencore-mbp162: this laptop has non-Apple firmware; carried from the laptop OpenCore EFI (row mbp162_efi): booter-quirk:AvoidRuntimeDefrag",
+   "booter-quirk:EnableSafeModeSlide": "opencore-mbp162: this laptop has non-Apple firmware; carried from the laptop OpenCore EFI (row mbp162_efi): booter-quirk:EnableSafeModeSlide",
+   "booter-quirk:FixupAppleEfiImages": "opencore-mbp162: this laptop has non-Apple firmware; carried from the laptop OpenCore EFI (row mbp162_efi): booter-quirk:FixupAppleEfiImages",
+   "booter-quirk:ProvideCustomSlide": "opencore-mbp162: this laptop has non-Apple firmware; carried from the laptop OpenCore EFI (row mbp162_efi): booter-quirk:ProvideCustomSlide",
+   "booter-quirk:SetupVirtualMap": "opencore-mbp162: this laptop has non-Apple firmware; carried from the laptop OpenCore EFI (row mbp162_efi): booter-quirk:SetupVirtualMap",
+   "kernel-quirk:AppleXcpmCfgLock": "opencore-mbp162: this laptop has non-Apple firmware; carried from the laptop OpenCore EFI (row mbp162_efi): kernel-quirk:AppleXcpmCfgLock",
+   "kernel-quirk:DisableIoMapper": "opencore-mbp162: this laptop has non-Apple firmware; carried from the laptop OpenCore EFI (row mbp162_efi): kernel-quirk:DisableIoMapper",
+   "kernel-quirk:PowerTimeoutKernelPanic": "opencore-mbp162: this laptop has non-Apple firmware; carried from the laptop OpenCore EFI (row mbp162_efi): kernel-quirk:PowerTimeoutKernelPanic",
+   "kernel-quirk:ProvideCurrentCpuInfo": "opencore-mbp162: this laptop has non-Apple firmware; carried from the laptop OpenCore EFI (row mbp162_efi): kernel-quirk:ProvideCurrentCpuInfo",
+   "kext:VirtualSMC.kext": "opencore-mbp162: this laptop has non-Apple firmware; carried from the laptop OpenCore EFI (row mbp162_efi): kext:VirtualSMC.kext",
+   "nvram-add:7C436110-AB2A-4BBB-A880-FE41995C9F82:run-efi-updater": "opencore-mbp162: this laptop has non-Apple firmware; carried from the laptop OpenCore EFI (row mbp162_efi): nvram-add:7C436110-AB2A-4BBB-A880-FE41995C9F82:run-efi-updater"
+  },
+  "kext_provenance": {
+   "AMFIPass.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\_CodeSignature\\CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+     "Contents\\Info.plist": "eb3fda04c0e8c8ce0ef4cfc984dcfb771db6aee476d379bd4bc3b7a74a00e4e9",
+     "Contents\\MacOS\\AMFIPass": "2d36aeca1740b258e6bb0b66844b5bfb59a0edb7cdd9ef78206689e5d223d8dc"
+    }
+   },
+   "AppleALC.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "e8735de5d1ae4baeb7c275dfbbd554d6cdc04d962c99e8e1fc4247f9bcff7984",
+     "Contents\\MacOS\\AppleALC": "21d5ffbf515aba5f9cacf48c0d4bd0b11189cb844133f696f027fd5d7998e9dd"
+    }
+   },
+   "BTLEAdvFixup.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "fd89d189c2fcce1b0506b4aa2863f20ec7ad125b3358985b87aac7e8e37406ec",
+     "Contents\\MacOS\\BTLEAdvFixup": "6b51add393c1bc7714af52ffc98890681d47f6b4ca28ff4ead7935b89cfd1a86"
+    }
+   },
+   "BlueToolFixup.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "2a288565db22a8b46cfbf893a9bd2baa3ba8d32e184aa406f2ff52a487df2f85",
+     "Contents\\MacOS\\BlueToolFixup": "1f59a3888be04dd8d5a4cc6d3c1148c5c1ffc90f84205f702a3c8bbb53f5700e"
+    }
+   },
+   "BrightnessKeys.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "f055eb6f0caff1a8c4ccbdccf337a0a177b751050fb0ad4dda3d750d0b1f6d62",
+     "Contents\\MacOS\\BrightnessKeys": "f47210181030a6005ccb17c125dbe81b359c2c9fd74c12b99b860b8b5f44a72a"
+    }
+   },
+   "CpuTopologyRebuild.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "36ee8b76c43df4a9390163b410d80acd05af4f815f2b71c3ec0e67f9fb76e2f4",
+     "Contents\\MacOS\\CpuTopologyRebuild": "0e36496ff627db53002ad04bd8e1e910909e083e587609fb9b472d5f2d7bde07"
+    }
+   },
+   "ForbiddenItlwm.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "d77cd3f485bc233cb83d2653aa79a58f41a5228f8b4e0549e64adb2a1f8448d8",
+     "Contents\\MacOS\\ForbiddenItlwm": "5a39e88aa9ae14c3de60e950735dc83cbdd022126f02d603e3704252b9d21451"
+    }
+   },
+   "IntelBluetoothFirmware.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "43879b09f71fe0ccc17f54d514e3cbfc7257ae17dc7b9e1819749792eec64b3b",
+     "Contents\\MacOS\\IntelBluetoothFirmware": "1c6c82a4cff1eab860e3af87584f3b42ab5924444b251aab1e41d2557228c1a4"
+    }
+   },
+   "Lilu.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "c35d818b19efeb0c75cf8a38786e24224c73ea720b941d02896b9bbddb370d74",
+     "Contents\\MacOS\\Lilu": "5ef86d5b44df5a8dcd12d406830c1bb45acaaec2ddbef3d64d5ac3e158ca2936"
+    }
+   },
+   "NVMeFix.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "497be1345c277df6cd131715e39c12c834ad22237b94a82d50b2039e10549d67",
+     "Contents\\MacOS\\NVMeFix": "fd6e1047f257dd492ca9636abd36a08569cb5fe3c0b7111d39373fabcb529263"
+    }
+   },
+   "RealtekRTL8111.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "6b8a99e7c4addb5bd3c2c23b1b13f529805ad77b8b5f7d5d8d874ba8ac7377e2",
+     "Contents\\MacOS\\RealtekRTL8111": "58466468a3dc6264150d7635c9d2ebcdd57dad4d44c363510dddc3feb771324c",
+     "Contents\\Resources\\en.lproj\\InfoPlist.strings": "39cf2ee07b7b333e7c179d0bf4d798a5b72af6a4e584f51e642703bbfa4fc828"
+    }
+   },
+   "RestrictEvents.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "b54d03226e167056264f627e5fc58452ebfa1549f21356eec48e1516ed808484",
+     "Contents\\MacOS\\RestrictEvents": "8a244c696234c4ae1dec7c318664c57b685f9d2501e8bb6649ec805b21e9fa3a"
+    }
+   },
+   "SMCBatteryManager.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "cb574efbba6ce898bc11bb98fa00f7df87aab4a257e289aad7483aeb4dfb743d",
+     "Contents\\MacOS\\SMCBatteryManager": "8bf7346ef9a6cd90ce7fa90f435465ecef5d5e3e801f8a7464aeb804eb666c68",
+     "Contents\\Resources\\SSDT-BATC.dsl": "e66bbd57e5c6ef0ddbc3a6e51f68fe875d84709b73d4772e1c193269f2a89e4b"
+    }
+   },
+   "SMCLightSensor.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "4bea4e7a033574af054511bc922cd1ddc3ae8f783e6ca12a67a7715dd3830cfb",
+     "Contents\\MacOS\\SMCLightSensor": "f94bb3d5adef1722a4f8b89effb0a716c3b1a558a182dd63a71f02d8f66c6db6"
+    }
+   },
+   "SMCProcessor.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "8eac4b276b9bcbaf81a4508dbb57e3417e3a1d85f76cdde3aa6e84cf7ffa3e76",
+     "Contents\\MacOS\\SMCProcessor": "686036dd4abb5cde18aeed142c8297baf61724f1d3e87b7fcf6cec87a13d1528"
+    }
+   },
+   "SMCSuperIO.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "16a44599792ca7e1ab87e8826a9cd20b6440a311a71dab0087d6d0e03f044346",
+     "Contents\\MacOS\\SMCSuperIO": "58c3d7de0acc83f26d52edfae696a65f5df46ee7017559858195a0a715c9a8e2"
+    }
+   },
+   "SimpleHDA.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "7aa8f2a3fd9757c64c8ea77fd55a98671675bd303b1279fe741db902250290b3",
+     "Contents\\MacOS\\SimpleHDA": "9c8a67de53bf56f80c01108ee07f9d1515cfc312b0c45cd64137924a18172b84"
+    }
+   },
+   "USBToolBox.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "f6095d4d3b026aa05169a71b32313d343ab4ac114a2be667dd64479d6643cab3",
+     "Contents\\MacOS\\USBToolBox": "c5c8dc205a079ee3f90b7875fb5ff622e4f15d32f29cf519123dab2822c422b7"
+    }
+   },
+   "UTBDefault.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "e831e8bc5b05d8ca6283909413368e1e5f12d7cd8473600fa3b9cc634157582a"
+    }
+   },
+   "VirtualSMC.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "332234697a5353dcbc697ba9d90eef1ec381b1fd72e5134399880eedb00d9e58",
+     "Contents\\MacOS\\VirtualSMC": "21413d7868ebbac56d915f4d79808b0da813230b70e05dbf044ba3db6e621197"
+    }
+   },
+   "VoodooI2C.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "a02a30fb2dc0ab837969de00eeaf7b227bc9a0cca91e924dd2430591604265cd",
+     "Contents\\MacOS\\VoodooI2C": "b5a8177a116379a8e697df9c762c07734924bfcd2c792615f3b838d5cfe38556",
+     "Contents\\PlugIns\\VoodooGPIO.kext\\Contents\\_CodeSignature\\CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+     "Contents\\PlugIns\\VoodooGPIO.kext\\Contents\\Info.plist": "d36ee876f853018ef886e1e997ee849fa7162072697ff777082ed5cb40c48e21",
+     "Contents\\PlugIns\\VoodooGPIO.kext\\Contents\\MacOS\\VoodooGPIO": "b2d1f218e6d379343221f2b285d2c55798a057562a2f5982f2bd8f7b9f338343",
+     "Contents\\PlugIns\\VoodooI2CServices.kext\\Contents\\_CodeSignature\\CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+     "Contents\\PlugIns\\VoodooI2CServices.kext\\Contents\\Info.plist": "2cb3ea0411d3c49b6a868f5d4d76bdc238b62340bc3015c7dbab9364776bd2ff",
+     "Contents\\PlugIns\\VoodooI2CServices.kext\\Contents\\MacOS\\VoodooI2CServices": "8b8888b8795418705ad47bc02590a017fa122d128edc7e6418add17fec37f3bb",
+     "Contents\\PlugIns\\VoodooInput.kext\\Contents\\_CodeSignature\\CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+     "Contents\\PlugIns\\VoodooInput.kext\\Contents\\Info.plist": "4b613689d908142e19554ffd6a1524dc029ba4e0f3cc2b6a0e03d9d82777264d",
+     "Contents\\PlugIns\\VoodooInput.kext\\Contents\\MacOS\\VoodooInput": "67262333fb9160b16e85c2cf040b6ecb9915eaef68e56ed386d3a55edffffdad"
+    }
+   },
+   "VoodooI2CHID.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\_CodeSignature\\CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+     "Contents\\Info.plist": "a968984eaeb0caf782c388baf4a05445e8da9214792e72f32859a8b3468cccf4",
+     "Contents\\MacOS\\VoodooI2CHID": "c80eff98c9b56eb4099df2fbc37a2794d47886545e65e313a695045cbdbb6d8a"
+    }
+   },
+   "VoodooPS2Controller.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "efd52cefc719c8b02cd79586373f6ff9ddb5ba3c6d868badb7bdc5661a7eedae",
+     "Contents\\MacOS\\VoodooPS2Controller": "be6f3aa9dc88954462e422df78d8d7d129cb91b8fd03c4018ef04cc9f472e8f0",
+     "Contents\\PlugIns\\VoodooInput.kext\\Contents\\_CodeSignature\\CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+     "Contents\\PlugIns\\VoodooInput.kext\\Contents\\Info.plist": "4b613689d908142e19554ffd6a1524dc029ba4e0f3cc2b6a0e03d9d82777264d",
+     "Contents\\PlugIns\\VoodooInput.kext\\Contents\\MacOS\\VoodooInput": "960a2b41616ad1a62fa6157e6a99c3d4d20e896b20dd7271ce2c6839cf725e31",
+     "Contents\\PlugIns\\VoodooPS2Keyboard.kext\\Contents\\Info.plist": "a6be92bf43672c41ba33e5ccc88a1bea7500fc4a9b90f610373973c42457367b",
+     "Contents\\PlugIns\\VoodooPS2Keyboard.kext\\Contents\\MacOS\\VoodooPS2Keyboard": "a1e4903278b2028da9fea8feeb911026fb029ed8164d947bd7481245ae86193b",
+     "Contents\\PlugIns\\VoodooPS2Mouse.kext\\Contents\\Info.plist": "f38bc6fc7971523aa7c23e43536cc5b5ed8bc9a49c729673bab9b136634ef294",
+     "Contents\\PlugIns\\VoodooPS2Mouse.kext\\Contents\\MacOS\\VoodooPS2Mouse": "075be10067839c38366da4f8864a87506e0c5d0305f98e540cd30e6da9adacab",
+     "Contents\\PlugIns\\VoodooPS2Trackpad.kext\\Contents\\Info.plist": "0085ac2f31668cc074a2eb984174b7e787029d044be3ac17003b0e4de8df36d7",
+     "Contents\\PlugIns\\VoodooPS2Trackpad.kext\\Contents\\MacOS\\VoodooPS2Trackpad": "e42cd2f68ee472829051b1c1f2b503c6db33c006ee4035e5698d104fe3c20049"
+    }
+   },
+   "WhateverXe.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "09b0103eba9f0524452b95a1b064abcde081e5cce4249a5813c2738898a597df",
+     "Contents\\MacOS\\WhateverXe": "3f5af800b8dab5b435e56da0bfdce9f4dcf39cc117ddb330107904f715948989"
+    }
+   },
+   "XHCI-unsupported.kext": {
+    "kind": "harvested-efi",
+    "source": "the laptop's OpenCore EFI built by OpCore-Simplify (row mbp162_efi); its kexts are kept as captured",
+    "files": {
+     "Contents\\Info.plist": "00fe5c096dbc349544260b205464c068b2a81ecf7541be4412ea7a752dd2cfd0"
+    }
+   }
+  }
+ }
+}

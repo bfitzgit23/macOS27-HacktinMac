@@ -1,0 +1,9 @@
+{
+ "comment": "mbp162: macOS 27.2.1 (26B131) image for the MacBookPro16,2 laptop = the OS layer of macpro71/generic plus the mbp162 pack's OpenCore (opencore-mbp162). Not a release profile until it boots.",
+ "target": "mbp162",
+ "packs": [
+  "mbp162"
+ ],
+ "recipes": [],
+ "release": false
+}

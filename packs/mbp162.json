@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "description": "MacBookPro16,2 laptop model pack (13th Gen Intel Core i7-13620H): the OpenCore EFI built with OpCore-Simplify (SMBIOS MacBookPro16,2, WhateverXe, VoodooI2C/VoodooPS2, battery, BrightnessKeys, Intel Wi-Fi/Bluetooth, AppleALC, Realtek Ethernet). Never detected: select it by name.",
+ "detect": {
+  "any_intel": true
+ },
+ "opt_in": true,
+ "oclp_patchsets": [],
+ "phase": "installer",
+ "proven_on": [],
+ "layer": "platform",
+ "kind": "model",
+ "platform": "mbp162-intel-laptop"
+}
