@@ -61,7 +61,7 @@ class Mbp162(unittest.TestCase):
     def test_the_real_laptop_efi_row_overlays(self):
         M['main'](['mbp162.py', str(self.d / 'esp'), str(TOP / 'store/inputs/mbp162-efi')])
         c = plistlib.loads((self.d / 'esp/EFI/OC/config.plist').read_bytes())
-        self.assertEqual(c['PlatformInfo']['Generic']['SystemProductName'], 'MacBookPro16,2')
+        self.assertEqual(c['PlatformInfo']['Generic']['SystemProductName'], 'Mac16,1')
         self.assertTrue((self.d / 'esp/EFI/OC/Kexts/VoodooI2C.kext').is_dir())
         self.assertTrue((self.d / 'esp/EFI/OC/ACPI/SSDT-PNLF.aml').is_file())
         self.assertEqual((self.d / 'esp/EFI/OC/Drivers/OpenRuntime.efi').read_bytes(), b'release-driver')

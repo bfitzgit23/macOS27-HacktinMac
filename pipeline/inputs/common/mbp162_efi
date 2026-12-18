@@ -1,4 +1,5 @@
-# OpenCore EFI built by OpCore-Simplify for the MacBookPro16,2 laptop (i7-13620H, VoodooI2C/PS2,
-# battery, BrightnessKeys, Intel Wi-Fi/Bluetooth): the laptop model pack opencore-mbp162 r1 overlays its
-# config, Kexts, ACPI and Resources onto the pipeline base ESP. Harvested; never shipped in a release.
-72ed6bcc272f127137d7b4480a0b9a1efdf1682eb87013153aad0ef9e0b9fe0e store/inputs/mbp162-efi
+# OpenCore EFI built by OpCore-Simplify for the laptop (i7-13620H, VoodooI2C/PS2, battery, BrightnessKeys,
+# Intel Wi-Fi/Bluetooth) with the SMBIOS forced to Mac16,1 (M4 MacBook Pro 14-inch, Apple Silicon).
+# The laptop model pack opencore-mbp162 overlays its config, Kexts, ACPI and Resources onto the pipeline
+# base ESP. Harvested; never shipped in a release.
+cd8437f4f68bedb1411f6e3aa4a6f3e9a8b895aa7bede265fc5024f598bc67c1 store/inputs/mbp162-efi

@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "name": "mbp162-no-oclp-patchsets",
- "model": "MacBookPro16,2",
- "comment": "The mbp162 target (pipeline/targets/mbp162.json): the laptop EFI built by OpCore-Simplify carries its own OpenCore, so this profile selects no OCLP root patch sets. An explicit empty patchset_order, not a missing profile: patches.py refuses a target without its profile.",
+ "model": "Mac16,1",
+ "comment": "The mbp162 target (pipeline/targets/mbp162.json): the laptop EFI built by OpCore-Simplify carries its own OpenCore, so this profile selects no OCLP root patch sets. Its SMBIOS is forced to the M4 MacBook Pro 14-inch identifier Mac16,1 (Apple Silicon). An explicit empty patchset_order, not a missing profile.",
  "patchset_order": [],
  "patches": {},
  "entries": []

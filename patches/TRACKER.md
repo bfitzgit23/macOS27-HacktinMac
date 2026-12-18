@@ -65,7 +65,7 @@ Optional: the patch's optional group (skipped when its inputs are missing or the
 | metalold-selectors | r10 | oclp-hook | product |  | x | x |  |  | ok | r10 2026-11-18 Row metalold_selectors hashes and publishes only libmetalold-selectors.dylib (`# hash: release- |
 | opencore-generic | r6 | post | experiment |  |  |  |  |  | **needs** | r6 2026-11-18 Test only: macos27tool-opencore knows the generic config from the generic target's `platform_dat |
 | opencore-macpro71 | r11 | post | product |  |  |  |  |  | ok | r11 2026-12-15 assembles again from pinned download rows (r10's `macpro71_stick_efi` is harvested, which a rel |
-| opencore-mbp162 | r1 | post | experiment |  |  |  |  |  | **needs** | r1 2026-12-18 New: MacBookPro16,2 laptop model pack from the owner's OpCore-Simplify EFI (row `mbp162_efi`): o |
+| opencore-mbp162 | r2 | post | experiment |  |  |  |  |  | **needs** | r2 2026-12-18 SMBIOS forced to the M4 MacBook Pro 14-inch identifier Mac16,1 (Apple Silicon, board J604AP), wi |
 | opencore-mbp92 | r5 | post | product |  | x | x |  |  | **needs** | r5 2026-11-17 HIDProxyKernelMatch.kext removed (r4): on hardware the Bluetooth HID-proxy devices stay stuck te |
 | rec-audio | r5 | recovery | product |  |  |  | x |  | **needs** | r5 2026-11-17 Every path in apply.sh is quoted: an install runs recipe scripts from the installer volume, whos |
 | rec-bluetooth-input | r5 | recovery | product |  |  |  | x |  | **needs** | r5 2026-11-17 Every path in apply.sh is quoted: an install runs recipe scripts from the installer volume, whos |

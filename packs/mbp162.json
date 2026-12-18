@@ -1,6 +1,6 @@
 {
  "format": 1,
- "description": "MacBookPro16,2 laptop model pack (13th Gen Intel Core i7-13620H): the OpenCore EFI built with OpCore-Simplify (SMBIOS MacBookPro16,2, WhateverXe, VoodooI2C/VoodooPS2, battery, BrightnessKeys, Intel Wi-Fi/Bluetooth, AppleALC, Realtek Ethernet). Never detected: select it by name.",
+ "description": "MacBookPro laptop model pack (13th Gen Intel Core i7-13620H) with the SMBIOS forced to the M4 MacBook Pro 14-inch identifier Mac16,1 (Apple Silicon; unvalidated on x86_64): the OpenCore EFI built with OpCore-Simplify (WhateverXe, VoodooI2C/VoodooPS2, battery, BrightnessKeys, Intel Wi-Fi/Bluetooth, AppleALC, Realtek Ethernet). Never detected: select it by name.",
  "detect": {
   "any_intel": true
  },

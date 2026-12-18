@@ -1,8 +1,8 @@
 {
- "model": "MacBookPro16,2",
- "board_id": "Mac-5F9802EFE386AA28",
+ "model": "Mac16,1",
+ "board_id": "J604AP",
  "gpu": "Intel UHD Graphics (13th Gen Intel Core i7-13620H, WhateverXe)",
- "comment": "mbp162: a MacBookPro16,2 laptop build (13th Gen Intel Core i7-13620H, 6P+4E, Intel UHD Graphics, VoodooI2C/VoodooPS2, battery, BrightnessKeys, Intel Wi-Fi/Bluetooth). It carries the OpenCore EFI the owner built with OpCore-Simplify (config, kexts, ACPI, resources) as the model pack opencore-mbp162; the OpenCore binaries stay the pinned release. Not for Mac hardware.",
+ "comment": "mbp162: a laptop build (13th Gen Intel Core i7-13620H, 6P+4E, Intel UHD Graphics, VoodooI2C/VoodooPS2, battery, BrightnessKeys, Intel Wi-Fi/Bluetooth). The SMBIOS is forced to the M4 MacBook Pro 14-inch (2024) identifier Mac16,1 (Apple Silicon; board J604AP): OpenCore 1.0.8 has no Mac16,1 platform data and macOS x86_64 does not support an Apple Silicon model, so this identity is unvalidated and likely will not boot. The OpenCore EFI built with OpCore-Simplify (config, kexts, ACPI, resources) is the model pack opencore-mbp162; the OpenCore binaries stay the pinned release. Not for Mac hardware.",
  "generic": true,
  "efi_build": {
   "base": "qemu_reference",
